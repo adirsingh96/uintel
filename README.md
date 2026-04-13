@@ -6,18 +6,6 @@ uintel is a Chrome extension that automatically converts your daily browsing int
 
 ---
 
-## Screenshots
-
-| Notes Tab | Daily Brief | Chat |
-|-----------|-------------|------|
-| ![Notes list](docs/screenshots/notes-list.png) | ![Daily brief](docs/screenshots/daily-brief.png) | ![Chat](docs/screenshots/chat.png) |
-
-| Voice Note | Memories | Sync |
-|------------|----------|------|
-| ![Voice recording](docs/screenshots/voice-note.png) | ![Memories](docs/screenshots/memories.png) | ![Sync](docs/screenshots/sync.png) |
-
----
-
 ## How it works
 
 ```
