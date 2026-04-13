@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Uploaded Intelligence",
+  "version": "1.0.0",
+  "description": "Chat with your browsing history using AI — 100% private, runs on your device.",
+  "permissions": ["history", "storage", "sidePanel"],
+  "host_permissions": [
+    "https://api.anthropic.com/*",
+    "https://api.openai.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Open Uploaded Intelligence"
+  }
+}
